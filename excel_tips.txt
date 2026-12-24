@@ -1,0 +1,36 @@
+1) Double tap Home to hide ribbon
+2) Text is left aligned and Date is right aligned by default
+3) Right click autofill to see more values
+4) Autofill also copies formulas
+5) ctrl + ~ for showing formulas
+6) when using autofill for formula and we drag each cell value is incremented but if we don't want a particular cell value to increment we can highlight and press F4 and it will put $ sign on it (absolute)
+7) relative vs absolute references
+8) default behaviour for Auto sum is it will look up and then if no numeric value found it will look left
+9) Alt + = : Auto sum shortcut key
+10) select multiple cells and press the shortcut key and the formula will be populated for all cells.
+11) double click on the square of the cell instead of pulling it for autofill
+
+================ Modifying Excel Workbook =========================
+
+12) select a group of cells and when we move the cursor to the border then we can move and drag that group
+13) we can copy from one sheet to other (ctrl c) and when we paste we just need to look for absolute references and correct if any
+14) when we hover the cursor between columns or rows we get an arrow for increasing or decreasing width. We can select multiple columns and rows and do the same and it will increase or decrease it for all those rows or columns
+15) if we hover on any columns right and double click then it will autofit. If we select multiple columns and hover in between any column and double click then it will autofit all columns based on the largest value
+16) when we see #### just double click for autofit and it becomes normal
+
+================ Formatting Data in an Excel Worksheet =========================
+
+17) format the numbers as currency and can also hide the currency symbol with the comma sign
+18) don't have to multiply by 100 just select percentage
+19) click on a cell with some formatting and then single click on the paint icon (format painter) in clipboard and then click on other cell - same formatting will get applied to this cell. If we double click the format painter then we can format multiple cells with the one selected (press escape for done)
+20) go to editing (under home) select clear dropdown button (clear formats) and it will clear any type of formatting on the selected cells (even the date will look as number)
+21) under Home go to styles (select a cell) and there are bunch of style and we can create a new style as well (select that) save according to you and now if we select multiple cells and just click that custom cell style it will get applied to those cells.
+22) go and select a date and click on more number formats and go to custom and lets say you gave mmm then it will be just months in 3 letters. similar try for others.
+23) go to styles -> conditional formatting. under that we select higher than and give some number and 	those numbers will get highlighted
+
+
+============== Inserting Images =====================
+
+24) Insert -> illustration -> images
+25) Insert -> illustration -> shapes -> select shapes and then we can also click yellow dots to change the shape. we can also click shape format (it will appear as new tab automatically after selecting a shape) to modify shapes.
+26) click on Insert -> illustration -> SmartArt and we will have fancy diagrams like art List, Process, Hierarchy, Relationship, Matrix, Pyramid, Timeline.
